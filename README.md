@@ -12,8 +12,8 @@ This is the profile of The Dressed in Jacket, complete with standard powerscalin
 - **Name:** The Dressed in Jacket
 - **Origin / Universe:** Rsaragang Community Server (2023)
 - **Original Medium:** Comic (Non-Anime Cosmology)
-- **Classification:** Supreme Metaphysical Being, Embodiment of Dreams, Author, and Absolute Pinnacle of the Narrative
-- **VSBW Tier:** High 1-A+ to Tier 0
+- **Classification:** Metaphysical Being, Embodiment of Dreams, Second Author, and Pinnacle of the Narrative
+- **VSBW Tier:** High 1-A+ to Tier 0, below the original author
 - **CSAP Tier:** 1-S (Standing at the peak of the Extraversal hierarchy, below the original author)
 
 ## Appearance & Personality
