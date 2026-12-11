@@ -1,7 +1,7 @@
 # THE-DRESSED-IN-JACKET-POWER-SCALING
 # The Dressed in Jacket
 
-This is the profile of The Dressed in Jacket, complete with standard powerscaling wiki formats (CSAP/VSBW), character quotes, in-depth lore, and an image prompt created in 2023 by hundreds of community members.
+This is the profile of The Dressed in Jacket, complete with standard powerscaling wiki formats (CSAP/VSBW), character quotes, in-depth lore, and an image prompt created in 2023 by hundreds of community members.Actually, this character was previously an ordinary human, but he became very strong after school graduation started to arrive.
 
 # The Dressed in Jacket
 
